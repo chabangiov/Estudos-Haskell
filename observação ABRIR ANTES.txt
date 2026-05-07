@@ -1,0 +1,7 @@
+  No momento de enviar o arquivo Main, precisei fazer uma alteração e 
+reenviá-lo, o Teams automaticamente colocou um número na frente do arquivo.
+
+  Peço que edite o nome do arquivo de "Main 1.hs" para apenas "Main.hs",
+pois não foi possível renomear este arquivo no sistema de entrega do Teams.
+
+  Agradeço a compreensão.

@@ -1,0 +1,4 @@
+=== ESTATÍSTICAS DO DOCUMENTO ===
+Linhas: 3
+Palavras: 10
+Caracteres: 48
